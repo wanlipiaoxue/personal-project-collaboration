@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人项目协作"
+  short_description: "按任务需要处理角色分工、派工承接、证据验收与上下文接续，保持轻量协作"
+  default_prompt: "使用 $personal-project-collaboration，按当前项目授权处理这次协作任务并给出可执行的下一步。"
